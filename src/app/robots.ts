@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
+import { siteConfig } from "@/lib/data";
 
-const SITE_URL = "https://itsokyash.online";
+const SITE_URL = siteConfig.url;
 
 export default function robots(): MetadataRoute.Robots {
   return {

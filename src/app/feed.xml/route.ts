@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { projects, siteConfig } from "@/lib/data";
 
-const SITE_URL = "https://itsokyash.online";
+const SITE_URL = siteConfig.url;
 
 function escapeXml(text: string): string {
   return text

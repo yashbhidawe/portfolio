@@ -29,6 +29,9 @@ export const GITHUB_USERNAME = "yashbhidawe";
 
 export const siteConfig = {
   name: "Yash",
+  fullName: "Yash Bhidawe",
+  // Primary domain: apex redirects here, so canonical URLs must use it.
+  url: "https://www.itsokyash.online",
   headline: "Full-stack dev \n Who cares about UX!",
 
   location: "Pune, India",
