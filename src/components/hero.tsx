@@ -31,7 +31,7 @@ export default function Hero() {
         >
           <Image
             src={heroImage}
-            alt={siteConfig.name}
+            alt={siteConfig.fullName}
             width={64}
             height={64}
             className="object-cover w-full h-full"
@@ -39,9 +39,9 @@ export default function Hero() {
           />
         </motion.div>
         <div className="space-y-0.5">
-          <h2 className="font-body text-sm font-semibold tracking-wide text-on-surface">
-            {siteConfig.name}
-          </h2>
+          <h1 className="font-body text-sm font-semibold tracking-wide text-on-surface">
+            {siteConfig.fullName}
+          </h1>
           <p className="font-body text-xs text-on-surface/40 uppercase tracking-widest">
             {siteConfig.location}
           </p>
@@ -49,14 +49,14 @@ export default function Hero() {
       </motion.div>
 
       {/* Headline */}
-      <motion.h1
+      <motion.p
         className="font-display text-[2.5rem] md:text-[3.25rem] leading-[1.15] tracking-tight text-on-surface mb-10 whitespace-pre-line"
         initial={{ opacity: 0, y: 28 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease, delay: 0.12 }}
       >
         {siteConfig.headline}
-      </motion.h1>
+      </motion.p>
 
       {/* Bio + CTA */}
       <motion.div

@@ -1,13 +1,13 @@
 # Yash Bhidawe
 
-> Full-stack software engineer in Pune, India. Ships end-to-end web apps with MERN and FastAPI, with strong UI/UX focus. This file summarizes itsokyash.online and related links for language models and agents.
+> Full-stack software engineer in Pune, India. Ships end-to-end web apps with MERN and FastAPI, with strong UI/UX focus. This file summarizes www.itsokyash.online and related links for language models and agents.
 
 Yash Bhidawe is the public name on this portfolio. Current role: Software Engineer at EaseMyExpo (exhibition / stall tooling, AI-assisted design, OCR pipelines). Stack emphasis: React, Next.js, TypeScript, Node, MongoDB, FastAPI, PostgreSQL, Redis, Firebase. GitHub username for open source and project repos: yashbhidawe.
 
 ## Site
 
-- [Home / portfolio](https://itsokyash.online/): Single-page portfolio with projects, experience, and contact.
-- [RSS feed (projects)](https://itsokyash.online/feed.xml): RSS 2.0 listing featured projects with short descriptions and links.
+- [Home / portfolio](https://www.itsokyash.online/): Single-page portfolio with projects, experience, and contact.
+- [RSS feed (projects)](https://www.itsokyash.online/feed.xml): RSS 2.0 listing featured projects with short descriptions and links.
 
 ## Profiles
 
@@ -29,6 +29,6 @@ Yash Bhidawe is the public name on this portfolio. Current role: Software Engine
 ## Optional
 
 - [Resume (Google Drive)](https://drive.google.com/file/d/1JNDLqhHBwqM8fT7EXypclXkh96I8g9W1/view): CV / resume PDF link.
-- [Sitemap](https://itsokyash.online/sitemap.xml): Crawler-oriented URL list for this domain.
-- [robots.txt](https://itsokyash.online/robots.txt): Crawler rules and sitemap pointer.
+- [Sitemap](https://www.itsokyash.online/sitemap.xml): Crawler-oriented URL list for this domain.
+- [robots.txt](https://www.itsokyash.online/robots.txt): Crawler rules and sitemap pointer.
 - [Instagram](https://www.instagram.com/itsokyash_/): Personal Instagram.
