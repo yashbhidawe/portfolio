@@ -1,16 +1,8 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
-import { Newsreader, Public_Sans } from "next/font/google";
-import { ThemeProvider } from "@/lib/theme-context";
-import { siteConfig } from "@/lib/data";
-import ThemeTransition from "@/components/theme-transition";
+import { Public_Sans } from "next/font/google";
+import { education, siteConfig, skills } from "@/lib/data";
 import "./globals.css";
-
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-});
 
 const publicSans = Public_Sans({
   subsets: ["latin"],
@@ -20,8 +12,7 @@ const publicSans = Public_Sans({
 
 export const metadata: Metadata = {
   title: "Yash Bhidawe — Full-Stack Engineer",
-  description:
-    "Yash Bhidawe is a Full-Stack Software Engineer building scalable systems and pixel-perfect UIs. Explore my digital archive of MERN & FastAPI apps and AI tools.",
+  description: siteConfig.bio,
   keywords: [
     "Yash Bhidawe",
     "Full-Stack Engineer",
@@ -31,7 +22,7 @@ export const metadata: Metadata = {
     "Next.js",
     "FastAPI",
     "TypeScript",
-    "MERN",
+    "React Three Fiber",
     "AI Tools",
   ],
   authors: [{ name: "Yash Bhidawe", url: siteConfig.url }],
@@ -56,8 +47,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Yash Bhidawe — Full-Stack Engineer",
-    description:
-      "Yash Bhidawe is a Full-Stack Software Engineer building scalable systems and pixel-perfect UIs. Explore my digital archive of MERN & FastAPI apps and AI tools.",
+    description: siteConfig.bio,
     url: "/",
     siteName: "Yash Bhidawe Portfolio",
     locale: "en_US",
@@ -67,8 +57,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Yash Bhidawe — Full-Stack Engineer",
-    description:
-      "Yash Bhidawe is a Full-Stack Software Engineer building scalable systems and pixel-perfect UIs. Explore my digital archive of MERN & FastAPI apps and AI tools.",
+    description: siteConfig.bio,
     creator: "@itsokyash_",
     // twitter:image comes from app/twitter-image.tsx
   },
@@ -85,7 +74,8 @@ export default function RootLayout({
     name: "Yash Bhidawe",
     url: siteConfig.url,
     image: `${siteConfig.url}/opengraph-image`,
-    jobTitle: "Full-Stack Software Engineer",
+    jobTitle: siteConfig.currentRole,
+    alumniOf: { "@type": "CollegeOrUniversity", name: education.school },
     worksFor: {
       "@type": "Organization",
       name: siteConfig.currentCompany,
@@ -96,7 +86,7 @@ export default function RootLayout({
       addressLocality: "Pune",
       addressCountry: "IN",
     },
-    knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "MongoDB", "FastAPI", "PostgreSQL"],
+    knowsAbout: Object.values(skills).flat(),
     sameAs: [
       "https://github.com/yashbhidawe",
       "https://linkedin.com/in/itsokyash",
@@ -105,24 +95,14 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${newsreader.variable} ${publicSans.variable}`} suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark')}catch(e){}})()`,
-          }}
-        />
-      </head>
+    <html lang="en" className={publicSans.variable}>
       <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <ThemeProvider>
-          <ThemeTransition />
-          <Analytics />
-          {children}
-        </ThemeProvider>
+        <Analytics />
+        {children}
       </body>
     </html>
   );

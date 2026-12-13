@@ -7,12 +7,14 @@ import Contact from "@/components/contact";
 
 export default function Page() {
   return (
-    <div className="min-h-screen bg-surface selection:bg-primary/20 selection:text-primary">
+    <div className="page-shell" id="top">
       <Hero />
-      <Experience />
-      <Skills />
-      <Projects />
-      <GitHubGraph />
+      <main>
+        <Experience />
+        <Projects />
+        <Skills />
+        <GitHubGraph />
+      </main>
       <Contact />
     </div>
   );
