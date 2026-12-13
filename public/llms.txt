@@ -1,8 +1,8 @@
 # Yash Bhidawe
 
-> Full-stack software engineer in Pune, India. Ships end-to-end web apps with MERN and FastAPI, with strong UI/UX focus. This file summarizes www.itsokyash.online and related links for language models and agents.
+> Full-stack software engineer in Pune, India. Builds AI-assisted 3D design tools at EaseMyExpo, real-time apps and multilingual meeting software.
 
-Yash Bhidawe is the public name on this portfolio. Current role: Software Engineer at EaseMyExpo (exhibition / stall tooling, AI-assisted design, OCR pipelines). Stack emphasis: React, Next.js, TypeScript, Node, MongoDB, FastAPI, PostgreSQL, Redis, Firebase. GitHub username for open source and project repos: yashbhidawe.
+Yash Bhidawe is a Software Engineer at EaseMyExpo (November 2025 to present), following a software development internship there. His work spans React Three Fiber, FastAPI, Node.js, Gemini and OCR. He earned a BBA-CA from Savitribai Phule Pune University in April 2025.
 
 ## Site
 
@@ -14,21 +14,25 @@ Yash Bhidawe is the public name on this portfolio. Current role: Software Engine
 - [GitHub](https://github.com/yashbhidawe): Code and project repositories.
 - [LinkedIn](https://linkedin.com/in/itsokyash): Professional profile.
 - [X (Twitter)](https://x.com/itsokyash_): Social profile (@itsokyash_).
-- [Email](mailto:yashbhidawe@gmail.com): Direct contact.
+- [Email](mailto:itsokyash@gmail.com): Direct contact.
 
-## Featured projects (live)
+## Featured projects
+
+- [Minutes](https://minutes.itsokyash.online): Meeting notes and cited search for Hindi, English and Hinglish calls using Whisper and Gemini. [Code](https://github.com/yashbhidawe/minutes)
+- Live Auctions: Real-time bids and live video with React Native, Redis, WebSockets and Agora. [Server](https://github.com/yashbhidawe/Live-Auction-Server) and [client](https://github.com/yashbhidawe/Live-Auction-Client)
+
+## Additional projects
 
 - [GuidenaHQ](https://guidenahq.vercel.app/): Mentorship platform—requests, mentorships, real-time chat, video meetings.
 - [Printi.in](https://printi.in): Custom printing e-commerce with admin tooling.
-- [Stallscan](https://stallscan.vercel.app/): Floorplan OCR + LLMs for stall data and lead generation (FastAPI, React, TypeScript).
+- [StallScan](https://stallscan.vercel.app/): Floorplan OCR + LLMs for stall data and lead generation (FastAPI, React, TypeScript).
 - [Tinder For Geeks](https://tinder-for-geeks.vercel.app): Developer matchmaking with real-time chat and swipes.
-- [Live-Auction (Expo build)](https://expo.dev/accounts/itsokyash/projects/live-auction/builds/53493fe0-3a46-447e-a86b-e1e7c464ebc7): React Native live bidding app.
 - [Trillicorn Technology (landing)](https://trillicorn-technology.vercel.app/): Startup marketing site.
 - [Vakratund Advertisings](https://www.vakratundaadvertising.com/): Agency site (branding / marketing focus).
 
 ## Optional
 
-- [Resume (Google Drive)](https://drive.google.com/file/d/1JNDLqhHBwqM8fT7EXypclXkh96I8g9W1/view): CV / resume PDF link.
+- [Resume](https://www.itsokyash.online/resume): CV / resume PDF link.
 - [Sitemap](https://www.itsokyash.online/sitemap.xml): Crawler-oriented URL list for this domain.
 - [robots.txt](https://www.itsokyash.online/robots.txt): Crawler rules and sitemap pointer.
 - [Instagram](https://www.instagram.com/itsokyash_/): Personal Instagram.
